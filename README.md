@@ -1,50 +1,49 @@
-# Hotel Booking Database
+# Hotellbokningsdatabasen
 
-This repository contains a hotel booking database project built as a SQL assignment.
-It includes database design, implementation, query examples, performance optimization,
-and security considerations for a hotel reservation system.
+Detta repo innehåller en hotellbokningsdatabas som uppgift i SQL.
+Den visar databasdesign, implementering, frågeexempel, prestandaoptimering och säkerhetsaspekter för ett hotellbokningssystem.
 
-## Project Overview
+## Projektöversikt
 
-The project models a hotel booking system with:
+Projektet modellerar ett hotellbokningssystem med:
 
-- Guest management
-- Reservation records
-- Room types and pricing
-- SQL schemas and sample data
-- Stored procedures for date-based guest lookups
-- Index optimization for query performance
-- User access control examples
-- Backup and restore workflow
+- Gästhantering
+- Bokningsposter
+- Rumstyper och prisstruktur
+- SQL-scheman och exempeldata
+- Stored procedure för datumbaserad gästsökning
+- Indexoptimering för bättre prestanda
+- Exempel på användarbehörighet
+- Backup- och återställningsflöde
 
-## Repository Contents
+## Innehåll i repot
 
-- `komplett databashantering och SQL.md` – main project document with full SQL scripts, ER diagram, stored procedures, and analysis.
-- `README.md` – this project overview.
+- `komplett databashantering och SQL.md` – huvudfil med SQL-skript, ER-diagram, stored procedures och analys.
+- `README.md` – projektöversikt.
 
-## Features
+## Funktioner
 
-- relational schema design with primary and foreign keys
-- normalized structure for guests, reservations and room types
-- sample inserts for guests, reservations and room categories
-- stored procedure to find current guests for a selected date
-- index example to speed up reservation date queries
-- sample MySQL user creation with limited read access
-- backup and restore examples using `mysqldump`
+- relationsschema med primär- och främmande nycklar
+- normaliserad datamodell för gäster, bokningar och rumstyper
+- exempeldata för gäster, bokningar och rumstyper
+- stored procedure för att hitta aktuella gäster på ett valt datum
+- indexexempel för snabbare bokningsfrågor
+- exempel på MySQL-användare med begränsad läsbehörighet
+- backup och återställning med `mysqldump`
 
-## Usage
+## Användning
 
-1. Open `komplett databashantering och SQL.md`.
-2. Review the database schema and sample SQL statements.
-3. Execute the SQL code in a MySQL-compatible database.
-4. Test the stored procedure and index optimization queries.
+1. Öppna `komplett databashantering och SQL.md`.
+2. Gå igenom databasmodellen och SQL-exemplen.
+3. Kör SQL-koden i en MySQL-kompatibel databas.
+4. Testa stored procedure och indexoptimering.
 
-## Suggested GitHub Repository Name
+## Föreslaget GitHub-reponamn
 
 `hotel-booking-database`
 
-## Notes
+## Noteringar
 
-This project is formatted as an individual assignment and demonstrates SQL/database skills
-for a hotel reservation scenario. The focus is both on correct design and practical SQL usage.
+Projektet är format som en individuell uppgift och visar SQL- och databaskunskaper
+för ett hotellbokningsscenario. Fokus ligger på både korrekt design och praktisk SQL-användning.
 
