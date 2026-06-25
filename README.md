@@ -1,35 +1,50 @@
-# Uppgift 1: Individuell uppgift
+# Hotel Booking Database
 
-Gör så här:
+This repository contains a hotel booking database project built as a SQL assignment.
+It includes database design, implementation, query examples, performance optimization,
+and security considerations for a hotel reservation system.
 
-1. Skriv ditt dokument i en vanlig textfil i formatet [Markdown][1] utan HTML. Lägg in bilder vid behov eller (ännu hellre) bädda in [Mermaid][2] i Markdown-texten.
+## Project Overview
 
-2. Skriv vilken grunddel som du fått tilldelad och följer.
+The project models a hotel booking system with:
 
-3. Var tydlig i texten om du även gör VG-delen.
+- Guest management
+- Reservation records
+- Room types and pricing
+- SQL schemas and sample data
+- Stored procedures for date-based guest lookups
+- Index optimization for query performance
+- User access control examples
+- Backup and restore workflow
 
-## Inlämning
+## Repository Contents
 
-Läs dokumentet "Studentguide till GitHub Classroom" som finns länkat i materialet från den första lektionen på Studentportalen.
+- `komplett databashantering och SQL.md` – main project document with full SQL scripts, ER diagram, stored procedures, and analysis.
+- `README.md` – this project overview.
 
-Dokumentet visar processen för att acceptera en uppgift, genomföra den, lämna in den, få feedback och göra korrigeringar utifrån feedbacken.
+## Features
 
-Det är mycket uppskattat om du ger feedback till utbildaren om det finns något i dokumentet som kan förbättras eller saknas.
+- relational schema design with primary and foreign keys
+- normalized structure for guests, reservations and room types
+- sample inserts for guests, reservations and room categories
+- stored procedure to find current guests for a selected date
+- index example to speed up reservation date queries
+- sample MySQL user creation with limited read access
+- backup and restore examples using `mysqldump`
 
-### Filer
+## Usage
 
-**Obligatoriska filer:**
+1. Open `komplett databashantering och SQL.md`.
+2. Review the database schema and sample SQL statements.
+3. Execute the SQL code in a MySQL-compatible database.
+4. Test the stored procedure and index optimization queries.
 
-| Filnamn | Beskrivning |
-| ------- | ----------- |
-| `*.md`  | Dokument.   |
+## Suggested GitHub Repository Name
 
-**Valfria filer:**
+`hotel-booking-database`
 
-| Filnamn | Beskrivning                                   |
-| ------- | --------------------------------------------- |
-| `img/*` | Eventuella bildfiler som länkas i dokumentet. |
+## Notes
 
+This project is formatted as an individual assignment and demonstrates SQL/database skills
+for a hotel reservation scenario. The focus is both on correct design and practical SQL usage.
 
-[1]: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github
-[2]: https://mermaid.js.org
