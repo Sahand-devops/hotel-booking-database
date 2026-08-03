@@ -1,10 +1,8 @@
 # Databashantering och SQL
 
 ## Inledning
-Denna uppgift behandlar design, normalisering, implementering och optimering av en hotellbokningsdatabas.
 
-**Grunddel:** Databasdesign, ER-diagram och SQL-frågor.  
-**VG-del:** Indexoptimering samt användarhantering och säkerhet.
+Detta projekt implementerar en enkel hotellbokningsdatabas med fokus på databasdesign, normalisering, SQL, prestandaanalys och säkerhet.
 
 ---
 
@@ -90,6 +88,7 @@ erDiagram
         string FullName
         string Email
     }
+
     Reservations {
         int ReservationID
         int GuestID
@@ -97,13 +96,15 @@ erDiagram
         date CheckOutDate
         int RoomNumber
     }
+
     RoomTypes {
         int RoomTypeID
         string TypeName
         string Description
-        float PricePerNight
+        decimal PricePerNight
     }
-    Guests ||--o{ Reservations : har
+
+    Guests ||--o{ Reservations : bokar
 ```
 
 
@@ -154,21 +155,6 @@ WHERE
 ```sql
 CREATE INDEX idx_checkin_checkout ON Reservations (CheckInDate, CheckOutDate);
 ```
-
-## Del 4: Användarhantering och säkerhet
-
-### Skapa användare med läsbehörighet
-```sql
-CREATE USER 'hotel_user'@'localhost' IDENTIFIED BY 'Password123';
-
-GRANT SELECT ON Reservations TO 'hotel_user'@'localhost';
-GRANT SELECT ON Guests TO 'hotel_user'@'localhost';
-
-FLUSH PRIVILEGES;
-```
-
----
-
 
 ## Del 4: Användarhantering, Säkerhet och Backup
 
